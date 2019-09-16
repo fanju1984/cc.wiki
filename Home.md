@@ -6,4 +6,4 @@
 * 课程安排
 * 考核要求
 
-**课件下载:** [CC01-Intro.pdf] (https://github.com/fanju1984/cc/blob/master/slides/2019/CC01-Intro.pdf)
+**课件下载:** [CC01-Intro.pdf](https://github.com/fanju1984/cc/blob/master/slides/2019/CC01-Intro.pdf)
